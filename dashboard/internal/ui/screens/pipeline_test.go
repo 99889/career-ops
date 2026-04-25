@@ -4,8 +4,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/santifer/career-ops/dashboard/internal/model"
-	"github.com/santifer/career-ops/dashboard/internal/theme"
+	"github.com/99889/career-ops/dashboard/internal/model"
+	"github.com/99889/career-ops/dashboard/internal/theme"
 )
 
 func TestWithReloadedDataPreservesStateAndSelection(t *testing.T) {

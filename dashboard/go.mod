@@ -1,4 +1,4 @@
-module github.com/santifer/career-ops/dashboard
+module github.com/99889/career-ops/dashboard
 
 go 1.24.2
 
